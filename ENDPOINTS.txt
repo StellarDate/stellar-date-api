@@ -1,0 +1,72 @@
+ENDPOINTS - STELLAR DATE API
+
+1. Ruta principal
+Método: GET
+
+URL:
+http://localhost:3000/
+
+Descripción:
+Verifica que la API esté funcionando correctamente.
+
+
+2. Registro de usuarios
+Método: POST
+
+URL:
+http://localhost:3000/registro
+
+Descripción:
+Permite registrar nuevos usuarios en la aplicación Stellar Date.
+
+Body JSON:
+{
+  "nombre": "Jaison",
+  "edad": 20,
+  "correo": "jaison@gmail.com",
+  "password": "12345",
+  "intereses": "Musica y viajes"
+}
+
+
+3. Inicio de sesión
+Método: POST
+
+URL:
+http://localhost:3000/login
+
+Descripción:
+Permite validar el acceso de usuarios registrados.
+
+Body JSON:
+{
+  "correo": "jaison@gmail.com",
+  "password": "12345"
+}
+
+
+4. Mostrar usuarios registrados
+Método: GET
+
+URL:
+http://localhost:3000/usuarios
+
+Descripción:
+Muestra la lista de usuarios registrados temporalmente en la API.
+
+
+5. Agendar cita
+Método: POST
+
+URL:
+http://localhost:3000/cita
+
+Descripción:
+Permite registrar una cita dentro de la aplicación Stellar Date.
+
+Body JSON:
+{
+  "usuario": "Jaison",
+  "fecha": "2026-05-30",
+  "lugar": "Cafe Central"
+}
